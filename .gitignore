@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/renders/
+/work/
+*.o
+*.metallib
+*.air
+*.bin
+*.mp4
+*.wav
+*.zip
+!docs/night-run.mp4
+!assets/foley.wav
