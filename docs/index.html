@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>NIGHT RUN · 雨夜追车 | Cinematic Renderer</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #f4f5f6; background: #0b0d10; font: 16px/1.6 system-ui, "PingFang SC", sans-serif }
+main { width: min(92vw, 1360px); margin: clamp(24px,5vh,70px) auto }
+header, footer, .label { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px }
+small, b, time { font: 600 12px/1.5 ui-monospace, monospace; letter-spacing: .08em }
+small, time { color: #aab5c2 }
+b, .number { color: #ff893f }
+h1 { margin: .16em 0 .3em; font: 900 italic clamp(50px,8.5vw,120px)/1 Arial, sans-serif; letter-spacing: -.065em }
+h1 span { color: #ff7628 }
+section { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(16px,2vw,32px) }
+figure { margin: 0; min-width: 0 }
+h2 { margin: 0; font-size: 18px; font-weight: 600 }
+.number { padding-right: .6em; font: bold italic 16px Arial, sans-serif }
+video { display: block; width: 100%; background: black; margin: 12px 0; aspect-ratio: 16 / 9; object-fit: contain }
+figure + figure video { aspect-ratio: 8 / 9 }
+p { font-size: 14px; margin: 0; color: #bfc8d3 }
+a { color: inherit; text-underline-offset: 4px; text-decoration-color: #566171 }
+a:hover { color: #ff893f }
+footer { margin-top: 2.4em; padding-top: 14px; border-top: 1px solid #30343b; font-size: 13px; color: #c3c9d2 }
+@media (max-width: 740px) { section { grid-template-columns: 1fr; gap: 32px } h1 { margin-bottom: .55em } }
+</style>
+</head>
+<body>
+<main>
+<header><b>ZEP1NYR</b><small>CINEMATIC RENDERER　/　24 FPS</small></header>
+<h1>NIGHT <span>RUN</span></h1>
+<section aria-label="雨夜赛车放映">
+<figure>
+  <div class="label"><h2><span class="number">01</span>雨夜追车</h2><time datetime="PT15S">00:15</time></div>
+  <video controls playsinline preload="metadata" poster="night-run-final.jpg" aria-label="雨夜追车，15 秒无配乐成片" src="night-run-final.mp4"></video>
+  <figcaption><p>从四层分屏到贴地追拍。保留引擎、换挡、风雨和压水声，无配乐。　<a href="night-run-final.mp4" download>下载成片</a></p></figcaption>
+</figure>
+<figure>
+  <div class="label"><h2><span class="number">02</span>同一段弯道</h2><time datetime="PT7.5S">00:07.5</time></div>
+  <video controls playsinline preload="metadata" poster="night-run-before-after.jpg" aria-label="贴地镜头对比，上为初版，下为成片" src="night-run-before-after.mp4"></video>
+  <figcaption><p>上为初版，下为成片。先原速，再半速。　<a href="night-run-before-after.mp4" download>下载对比</a></p></figcaption>
+</figure>
+</section>
+<footer><a href="../README.zh-CN.md">中文说明与提示词</a><a href="night-run.mp4">观看纯程序材质样片 ↗</a></footer>
+</main>
+<script>
+const films = document.querySelectorAll("video")
+for (const film of films) {
+  film.addEventListener("play", () => {
+    for (const other of films) if (other !== film) other.pause()
+  })
+}
+</script>
+</body>
+</html>

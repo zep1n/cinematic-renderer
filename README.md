@@ -1,12 +1,14 @@
 # Cinematic Renderer
 
-[简体中文](README.zh-CN.md) · [15-second demo with sound](docs/night-run.mp4) · [Codex skill](SKILL.md)
+[**简体中文 · 成片与前后对比**](README.zh-CN.md) · [Final film](docs/night-run-final.mp4) · [Before and after](docs/night-run-before-after.mp4) · [Procedural demo](docs/night-run.mp4) · [Codex skill](SKILL.md)
 
 A programmable rain race for Apple Silicon. **Night Run** starts with four views of the same shot, dives through a pack of open-wheel cars, then flies just above the wet asphalt. The camera, geometry, light, spray and engine sound are all editable in source.
 
 [![An orange race car throwing spray under floodlights, rendered using the procedural material](docs/chase.jpg)](docs/night-run.mp4)
 
-The [demo](docs/night-run.mp4) is a 720p viewing copy of a 1080p render at 24 fps. It uses the procedural material and a freshly synthesized stereo sound track. No video generation model, Blender or Unreal Engine was used.
+The [final film](docs/night-run-final.mp4) uses the original wing texture. For a close look at the lighting, camera and tire spray, watch the [comparison](docs/night-run-before-after.mp4) at normal speed and then in slow motion. The first pass is on top.
+
+The [procedural demo](docs/night-run.mp4) is a 720p viewing copy of a 1080p render at 24 fps. It uses the procedural material and a freshly synthesized stereo sound track. No video generation model, Blender or Unreal Engine was used.
 
 ## Render your first shot
 
@@ -53,7 +55,8 @@ Copy the skill files from this repository into a new skill directory. The follow
 skills="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$skills"
 mkdir "$skills/cinematic-renderer" && \
-  cp -R SKILL.md agents assets references scripts LICENSE "$skills/cinematic-renderer/"
+  cp -R SKILL.md README.md README.zh-CN.md LICENSE \
+    agents assets docs references scripts "$skills/cinematic-renderer/"
 ```
 
 Try this prompt in Codex. The bundled skill instructions are written in Chinese. The command-line interface is in English.
@@ -74,4 +77,4 @@ Code and documentation are released under the [MIT License](LICENSE). The includ
 
 - `assets/study.png` is an AI-generated still. The default orange **zep1nyr** preset samples it for rear-wing graphics and surface detail. Change the brand or paint to select the procedural version automatically, or specify `--look procedural`.
 - `assets/foley.wav` is a synthesized effects mix. Recreate it with `scripts/sound.py` or supply a full 15-second stem via `--audio`.
-- `docs/` contains viewing copies from the procedural render. These are never used as render inputs.
+- `docs/` includes the final cut, the before-and-after edit, and a separate procedural demo. These files are never used as render inputs.
