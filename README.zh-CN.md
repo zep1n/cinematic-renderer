@@ -1,6 +1,6 @@
 # Cinematic Renderer · 雨夜追车
 
-[English](README.md)　·　[在 Codex 里使用](#在-codex-里使用)　·　[直接运行脚本](#直接运行脚本)　·　[制作笔记](references/production.md)
+[English](README.md)　·　[在 Codex 里使用](#在-codex-里使用)　·　[直接运行脚本](#直接运行脚本)　·　[制作笔记](references/production.md)　·　[更多视频作品](https://github.com/zep1n/GPT-6.3-Video)
 
 **《NIGHT RUN》是一支用代码拍的 15 秒赛车短片。** 镜头从楼群上方俯冲，穿过车阵，贴近橙色赛车的左后轮，再沿车侧掠过。打开声音，能听到换挡、风切和轮胎压过积水的声音。全片没有配乐。
 

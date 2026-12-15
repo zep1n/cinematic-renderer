@@ -1,6 +1,6 @@
 # Cinematic Renderer
 
-[**简体中文 · 成片与前后对比**](README.zh-CN.md) · [Final film](docs/night-run-final.mp4) · [Before and after](docs/night-run-before-after.mp4) · [Procedural demo](docs/night-run.mp4) · [Codex skill](SKILL.md)
+[**简体中文 · 成片与前后对比**](README.zh-CN.md) · [Final film](docs/night-run-final.mp4) · [Before and after](docs/night-run-before-after.mp4) · [Procedural demo](docs/night-run.mp4) · [Codex skill](SKILL.md) · [More films by zep1nyr](https://github.com/zep1n/GPT-6.3-Video/blob/main/README.en.md)
 
 A programmable rain race for Apple Silicon. **Night Run** starts with four views of the same shot, dives through a pack of open-wheel cars, then flies just above the wet asphalt. The camera, geometry, light, spray and engine sound are all editable in source.
 
